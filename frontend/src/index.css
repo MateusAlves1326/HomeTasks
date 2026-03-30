@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Sora:wght@500;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-brand-sand: #f5efe4;
+  --color-brand-sky: #d7edf7;
+  --color-brand-ink: #1b2b33;
+  --color-brand-muted: #5f5137;
+  --color-brand-panel: rgba(255, 255, 255, 0.86);
+  --color-brand-line: #d8c8af;
+  --color-brand-chip: #ece4d5;
+  --color-brand-gold: #fff3db;
+  --color-brand-gold-line: #f2d08a;
+  --color-brand-gold-text: #5f4408;
+  --color-brand-cta: #c55b2f;
+  --color-brand-night: #152c38;
+  --font-sans: "Manrope", "Segoe UI", sans-serif;
+  --font-display: "Sora", "Segoe UI", sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply m-0 min-h-screen bg-brand-sand font-sans text-brand-ink;
+    background:
+      radial-gradient(circle at 12% 18%, rgba(197, 91, 47, 0.16), transparent 34%),
+      radial-gradient(circle at 80% 12%, rgba(24, 105, 138, 0.2), transparent 30%),
+      linear-gradient(145deg, #f5efe4, #d7edf7);
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    @apply font-sans;
+  }
+}
